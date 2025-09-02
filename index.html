@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>CodeHub - Master Programming Languages 🚀</title>
+    <meta name="description" content="Learn 20+ programming languages with interactive tutorials, modern UI, and Gen Z vibes 💻✨">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+    <!-- Animated Background Elements -->
+    <div class="cosmic-background">
+        <div class="stars"></div>
+        <div class="floating-shapes"></div>
+        <div class="gradient-orbs"></div>
+    </div>
+
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-code"></i>
+                        <div class="logo-pulse"></div>
+                    </div>
+                    <span class="logo-text">CodeHub</span>
+                </div>
+                <div class="header-actions">
+                    <div id="authButton">
+                        <!-- Auth button will be populated by JavaScript -->
+                    </div>
+                    <button class="theme-toggle" onclick="toggleTheme()">
+                        <i class="fas fa-moon"></i>
+                        <div class="theme-ripple"></div>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="search-container">
+                <div class="search-box">
+                    <div class="search-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <input type="text" id="searchInput" placeholder="Search the universe of code..." autocomplete="off">
+                    <div class="search-glow"></div>
+                </div>
+            </div>
+            
+            <nav class="nav-menu">
+                <div class="nav-section">
+                    <h3><i class="fas fa-rocket"></i> Programming Languages</h3>
+                    <div id="languagesList" class="languages-list">
+                        <!-- Languages will be populated here -->
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Live Stats Widget -->
+            <div class="stats-widget">
+                <h4><i class="fas fa-chart-line"></i> Live Stats</h4>
+                <div id="platformStats" class="stats-grid">
+                    <!-- Stats will be populated here -->
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Hero Section -->
+            <section class="hero-section">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="badge-text">✨ Most Innovative Learning Platform 2024</span>
+                        <div class="badge-glow"></div>
+                    </div>
+                    
+                    <h1 class="hero-title">
+                        <span class="title-line">Master the</span>
+                        <span class="title-highlight">Art of Code</span>
+                        <span class="title-line">in Style</span>
+                        <div class="title-underline"></div>
+                    </h1>
+                    
+                    <p class="hero-subtitle">
+                        Dive into the most immersive coding experience with 20+ languages, 
+                        interactive tutorials, and a community that never sleeps 🌙
+                    </p>
+                    
+                    <div class="hero-actions">
+                        <button class="cta-primary" onclick="startCodingJourney()" type="button">
+                            <span>Start Your Journey</span>
+                            <i class="fas fa-arrow-right"></i>
+                            <div class="button-particles"></div>
+                        </button>
+                        <button class="cta-secondary" onclick="exploreTech()" type="button">
+                            <span>Explore Tech Stack</span>
+                            <i class="fas fa-layer-group"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="50000">0</span>
+                            <span class="stat-label">Active Learners</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="120">0</span>
+                            <span class="stat-label">Tutorials</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="85">0</span>
+                            <span class="stat-label">Video Courses</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="floating-code">
+                        <div class="code-snippet" data-lang="python">print("Hello World!")</div>
+                        <div class="code-snippet" data-lang="javascript">console.log("Awesome!");</div>
+                        <div class="code-snippet" data-lang="java">System.out.println("Epic!");</div>
+                        <div class="code-snippet" data-lang="cpp">cout << "Amazing!" << endl;</div>
+                    </div>
+                    <div class="hero-illustration">
+                        <div class="illustration-circle">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <div class="orbit-ring ring-1"></div>
+                        <div class="orbit-ring ring-2"></div>
+                        <div class="orbit-ring ring-3"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dynamic Content Area -->
+            <div class="content-body" id="contentBody">
+                <div class="welcome-screen">
+                    <!-- Features Grid -->
+                    <section class="features-section">
+                        <div class="section-header">
+                            <h2 class="section-title">
+                                <span class="title-icon">🎯</span>
+                                Why Choose CodeHub?
+                            </h2>
+                            <p class="section-subtitle">Experience the future of programming education</p>
+                        </div>
+                        
+                        <div id="featuresGrid" class="features-grid">
+                            <!-- Features will be populated here -->
+                        </div>
+                    </section>
+
+                    <!-- Tech Stack Showcase -->
+                    <section class="tech-showcase">
+                        <div class="section-header">
+                            <h2 class="section-title">
+                                <span class="title-icon">⚡</span>
+                                Popular Technologies
+                            </h2>
+                            <p class="section-subtitle">Master the technologies that shape the future</p>
+                        </div>
+                        
+                        <div class="tech-carousel">
+                            <div class="tech-track" id="techTrack">
+                                <!-- Tech items will be populated here -->
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Community Section -->
+                    <section class="community-section">
+                        <div class="community-content">
+                            <div class="community-text">
+                                <h2>Join the Elite Developer Community</h2>
+                                <p>Connect with 50,000+ passionate developers worldwide. Share knowledge, collaborate on projects, and grow together.</p>
+                                <div class="community-features">
+                                    <div class="feature-item">
+                                        <i class="fas fa-users"></i>
+                                        <span>Global Network</span>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-code-branch"></i>
+                                        <span>Open Source Projects</span>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="fas fa-trophy"></i>
+                                        <span>Coding Challenges</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="community-visual">
+                                <div class="community-avatars">
+                                    <div class="avatar">👩‍💻</div>
+                                    <div class="avatar">👨‍💻</div>
+                                    <div class="avatar">👩‍🔬</div>
+                                    <div class="avatar">👨‍🎨</div>
+                                    <div class="avatar">👩‍🚀</div>
+                                    <div class="avatar">👨‍🔧</div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Particle System -->
+    <canvas id="particleCanvas"></canvas>
+
+    <!-- Enhanced Video Modal -->
+    <div id="videoModal" class="video-modal" style="opacity: 0; transition: opacity 0.3s ease;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="videoTitle"></h3>
+                <span class="close" onclick="closeVideoModal()">&times;</span>
+            </div>
+            <div class="modal-video-container">
+                <iframe id="videoFrame" src="" allowfullscreen allow="autoplay; encrypted-media; picture-in-picture" loading="lazy"></iframe>
+            </div>
+            <div class="modal-video-info">
+                <p id="videoChannel"><i class="fab fa-youtube"></i></p>
+                <div class="video-controls">
+                    <button onclick="window.open(window.currentVideo?.url || '#', '_blank')" class="watch-on-youtube">
+                        <i class="fab fa-youtube"></i> Watch on YouTube
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
